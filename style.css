@@ -1,0 +1,137 @@
+
+Html {
+	scroll-behavior: smooth;
+}Body {
+	margin: 0;
+	font-size: 1rem;
+	font-family: arial;
+}
+a {
+	text-decoration: none;
+	color: inherit;
+	transition: transform 0.2s ease;
+}
+.navbar {
+	display: flex;
+	background-color: black;
+	justify-content: space-between;
+	align-items: center;
+	padding: 2rem;
+	position: sticky;
+	height: 1vh;
+	top: 0;
+}
+.logo {
+	background-color: white;
+	border-radius: 50px;
+	display: flex;
+	align-items: center;
+	height:50px;
+	color: gold;
+	font-size: 1.5rem;
+	font-weight: bold;
+	padding: 7px;
+
+}
+.nav-link {
+	display: flex;
+	list-style: none;
+	color: white;
+	font-weight: bold;
+	gap: 4rem;
+	
+}
+.lobby {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin: 1vh;
+	padding: 5vh;
+	background-color: white;
+}
+hr {
+	height: 0.2rem;
+	width: 100%;
+	border: none;
+	background-color: lightgrey;
+	margin: 4rem 0;
+}
+.pendahuluan {
+	border-radius: 20px;
+	background-color: #333;
+	padding: 3vh;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	height: 40vh;
+	transition: transform 0.2s ease;
+}
+.pendahuluan:hover {
+	transform: scale(1.05);
+}
+.pendahuluan p {
+	color: lightgrey;
+	margin: auto 4rem;
+	font-weight: bold;
+}
+.pendahuluan h1 {
+	color: white;
+}
+.aboutme {
+	
+	display: flex;
+	gap: 2rem;
+	margin: 10vh;
+}
+.tentangsaya {
+	border-radius: 20px;
+	background-color: #333;
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	padding: 1rem;
+	align-items: center;
+	text-align: center;
+	transition: transform 0.2s ease;
+}
+.tentangsaya:hover {
+	transform: scale(1.05)
+}
+.tentangsaya h3{
+	color: white;
+}
+.tentangsaya p {
+	color: lightgrey;
+	margin: auto 2rem;
+}
+.kontak {
+	display: flex;
+	gap: 20rem;
+	align-items: center; 
+}
+.medsos {
+	background-color: 
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.wa, .ig, .gl {
+	margin: 0.5rem;
+	padding: 1rem;
+	font-weight: bold;
+	width: 30vh;
+	transition: transform 0.2s ease;
+}
+.wa {
+	Background-color: lightgreen;
+}
+.wa:hover, .ig:hover, .gl:hover {
+	transform: scale(1.1)
+}
+.ig {
+	background-color: pink;
+}
+.gl {
+	background-color: red;
+}
